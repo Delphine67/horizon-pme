@@ -12,6 +12,18 @@ export type ArticleIndexItem = {
 
 export const articlesIndex: ArticleIndexItem[] = [
   {
+    slug: `pme-btp-rse-marches-publics-2026`,
+    title: `PME du BTP : dès le 22 août 2026, sans RSE documentée, vous perdrez des marchés publics.`,
+    summary: `À partir du 22 août 2026, la loi Climat et Résilience impose un critère environnemental obligatoire dans tous les marchés publics. Pour les PME du BTP, les critères RSE représentent déjà 10 à 30 % de la note finale. Une démarche bien documentée peut faire gagner un appel d'offres. Une absence de preuves peut le faire perdre.`,
+    metaDescription: `RSE et marchés publics BTP 2026 : critère obligatoire, jusqu'à 30 % de la note. PME, êtes-vous prête ? Ce qu'il faut préparer avant le 22 août.`,
+    category: `RSE & obligations PME`,
+    tags: [`rse`, `marches-publics`, `btp`, `conformite`, `2026`],
+    publishedAt: `2026-06-27`,
+    readingTime: `7 min`,
+    featured: true,
+  },
+  
+  {
     slug: `par-ou-commencer-quand-tout-semble-prioritaire-dans-une-pme`,
     title: `Par où commencer quand tout semble prioritaire dans une PME`,
     summary: `Dans une PME, la surcharge du quotidien pousse souvent à traiter les sujets dans l'urgence plutôt que par ordre d'importance. Sécurité, RSE, marketing : ces trois leviers sont fréquemment relégués au second plan — jusqu'à ce qu'ils deviennent un problème.`,

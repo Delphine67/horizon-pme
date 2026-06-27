@@ -78,11 +78,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.3,
     },
+    {
+      url: `${baseUrl}/cookies`,
+      lastModified,
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
   ]
 
   const articlePages: MetadataRoute.Sitemap = articlesIndex.map((article) => ({
     url: `${baseUrl}/ressources/${article.slug}`,
-    lastModified,
+    lastModified: article.publishedAt,
     changeFrequency: 'monthly',
     priority: 0.7,
   }))
