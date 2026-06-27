@@ -10,6 +10,12 @@ const BRAND = {
 export type Section = {
   heading?: string
   paragraphs: string[]
+  callout?: {
+    type: 'checklist' | 'warning'
+    title: string
+    items: string[]
+    footer?: string
+  }
 }
 
 export type ArticleData = {
@@ -89,6 +95,33 @@ function ArticleBody({ sections }: { sections: Section[] }) {
                   </p>
                 ))}
               </div>
+
+              {section.callout && (
+                <div
+                  className="mt-8 rounded-[20px] border p-6"
+                  style={{
+                    background: section.callout.type === 'checklist' ? '#EEF3F7' : '#FFF4E5',
+                    borderColor: section.callout.type === 'checklist' ? '#2A4D69' : '#F2994A',
+                  }}
+                >
+                  <p className="text-lg font-bold" style={{ color: section.callout.type === 'checklist' ? '#2A4D69' : '#E07B00' }}>
+                    {section.callout.title}
+                  </p>
+                  <ul className="mt-4 space-y-2">
+                    {section.callout.items.map((item, iIndex) => (
+                      <li key={iIndex} className="flex items-start gap-2 leading-relaxed" style={{ color: '#5F7690' }}>
+                        <span>{section.callout!.type === 'checklist' ? '✅' : '→'}</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {section.callout.footer && (
+                    <p className="mt-4 text-sm italic" style={{ color: '#5F7690' }}>
+                      {section.callout.footer}
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
           ))}
 
